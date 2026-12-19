@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <p>North Star Bakery</p>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Our products</a></li>
+      <li><a href="about.html">About our bakery</a></li>
+      <li><a href="contact.html" aria-current="page">Contact and pre-orders</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h1>Contact and Pre-orders</h1>
+  <h2>Location and hours</h2>
+  <p>123 Main Street (sample address). Tuesday to Sunday, 7 am to 5 pm. Closed Monday.</p>
+  <h2>Send a request</h2>
+  <p>This practice form does not send orders. A pickup date is needed for pre-orders.</p>
+  <form action="contact.html" method="get">
+    <fieldset>
+      <legend>Your contact information</legend>
+      <p><label for="name">Name (required)</label><br>
+        <input id="name" name="name" type="text" required></p>
+      <p><label for="email">Email (required)</label><br>
+        <input id="email" name="email" type="email" required></p>
+    </fieldset>
+    <fieldset>
+      <legend>Request details</legend>
+      <p><label for="request">Request type (required)</label><br>
+        <select id="request" name="request" required>
+          <option value="">Choose a request type</option>
+          <option value="preorder">Pre-order</option>
+          <option value="question">General question</option>
+        </select></p>
+      <p><label for="pickup">Pickup date (for pre-orders)</label><br>
+        <input id="pickup" name="pickup" type="date"></p>
+      <p><label for="details">Item details or question (required)</label><br>
+        <textarea id="details" name="details" rows="4" required></textarea></p>
+      <p><label for="allergy">Allergy notes (optional)</label><br>
+        <textarea id="allergy" name="allergy" rows="3"></textarea></p>
+    </fieldset>
+    <button type="submit">Submit practice request</button>
+  </form>
+</main>
+<footer>
+  <p>North Star Bakery | Neighborhood bread and pastries</p>
+</footer>
+</body>
+</html>
